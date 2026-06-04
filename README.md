@@ -112,16 +112,6 @@ https://github.com/AyushVardhanOG/AI-Study-Assistant
 
 ---
 
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=AyushVardhanOG&show_icons=true&theme=tokyonight"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AyushVardhanOG&layout=compact&theme=tokyonight"/>
-
-</div>
-
 <br>
 
 <div align="center">
@@ -129,16 +119,6 @@ https://github.com/AyushVardhanOG/AI-Study-Assistant
 <img src="https://streak-stats.demolab.com?user=AyushVardhanOG&theme=tokyonight" />
 
 </div>
-
----
-
-## 🏆 Certifications
-
-📜 Google Gemini Certified Student
-
-📚 B.Tech CSE (Data Science)
-
-🤖 Generative AI Enthusiast
 
 ---
 

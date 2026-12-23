@@ -1,7 +1,7 @@
-<a href="https://ayushvardhanog.github.io"><img src="banner.svg" width="100%" alt="Pixel-art Ayush Vardhan Singh next to his laptop, with a little robot hopping along the ground. Building with AI, machine learning and Python."></a>
+<a href="https://ayushvardhanog.github.io"><img src="banner.svg" width="100%" alt="Illustration of Ayush studying at his desk at night with a laptop, a mug of tea and a desk lamp, while a glowing orb circles the table. Building with AI, ML and Python."></a>
 
 <p align="center">
-  <a href="https://ayushvardhanog.github.io"><img src="https://img.shields.io/badge/My_portfolio-ayushvardhanog.github.io-ffd23f?style=for-the-badge&labelColor=1b1424" alt="My portfolio: ayushvardhanog.github.io"></a>
+  <a href="https://ayushvardhanog.github.io"><img src="https://img.shields.io/badge/My_portfolio-ayushvardhanog.github.io-f2b880?style=for-the-badge&labelColor=2a2040" alt="My portfolio: ayushvardhanog.github.io"></a>
 </p>
 
 <p align="center">
@@ -10,14 +10,16 @@
 </p>
 
 <p align="center">
-  <img src="h-tools.svg" height="40" alt="Tech stack">
+  <img src="h-tools.svg" height="44" alt="My tech stack">
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,flask,gcp,git,github" alt="Python, JavaScript, Flask, Google Cloud, Git, GitHub">
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,flask,gcp,git,github,vscode" alt="Python, JavaScript, HTML, CSS, Flask, Google Cloud, Git, GitHub, VS Code">
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas">
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy">
   <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini API">
   <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" alt="Groq">
   <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code">
@@ -31,4 +33,4 @@
   <sub>Also: generative AI, prompt engineering, machine learning, deep learning and REST APIs</sub>
 </p>
 
-<a href="https://ayushvardhanog.github.io"><img src="footer.svg" width="100%" alt="Thanks for visiting! Continue at ayushvardhanog.github.io"></a>
+<a href="https://ayushvardhanog.github.io"><img src="footer.svg" width="100%" alt="Thanks for stopping by! ayushvardhanog.github.io"></a>

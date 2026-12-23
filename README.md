@@ -6,6 +6,11 @@
   <a href="https://ayushvardhanog.github.io"><img src="https://img.shields.io/badge/Portfolio-ayushvardhanog.github.io-ffd23f?style=for-the-badge&labelColor=5a3e08" alt="Portfolio: ayushvardhanog.github.io"></a>
 </p>
 
+<p align="center">
+  Final-year Computer Science (Data Science) student from Ahmedabad, India.<br>
+  I fell in love with AI early, and I've been building with it ever since.
+</p>
+
 <h3 align="center">Skills</h3>
 
 <p align="center">

@@ -14,16 +14,21 @@
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,html,css,flask,gcp,sklearn,git,github,vscode" alt="Python, JavaScript, HTML, CSS, Flask, Google Cloud, scikit-learn, Git, GitHub, VS Code">
+  <img src="https://skillicons.dev/icons?i=python,js,flask,gcp,git,github" alt="Python, JavaScript, Flask, Google Cloud, Git, GitHub">
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini API">
+  <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" alt="Groq">
   <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code">
-  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face">
-  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas">
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy">
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter">
+  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge" alt="SQL">
+  <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Render">
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge" alt="Tableau">
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge" alt="Excel">
+</p>
+
+<p align="center">
+  <sub>Also: generative AI, prompt engineering, machine learning, deep learning and REST APIs</sub>
 </p>
 
 <a href="https://ayushvardhanog.github.io"><img src="footer.svg" width="100%" alt="Thanks for visiting! Continue at ayushvardhanog.github.io"></a>
